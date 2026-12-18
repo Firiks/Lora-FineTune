@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local secrets
+.env
+
+# Logs
+*.log
+*.err
+
+# Generated at runtime: base-model cache and everything train.py / evals.py /
+# export_gguf.py write out (tens of GB). datasets/ has its own .gitignore.
+models/
+out/

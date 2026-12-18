@@ -1,0 +1,39 @@
+[project]
+name = "lora-finetune"
+version = "0.1.0"
+description = "Finetuning LoRA models for text generation."
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "Michal", email = "michalk12456@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "bitsandbytes>=0.51.0",
+    "datasets>=5.2.0",
+    "gguf>=0.19.0",
+    "peft>=0.22.0",
+    "python-dotenv>=1.2.4",
+    "sentencepiece>=0.2.3",
+    "torch>=2.14.1",
+    "trl>=1.20.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "" 
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
